@@ -59,11 +59,6 @@ OpenAN is governed by its community under the OpenAN Technical Charter:
 
 Details are in the [governance](https://github.com/project-openan/governance) repository. Each repository lists its maintainers in its MAINTAINERS.md file.
 
-## Founding Contributors
-
-- **China Mobile** : Kickoff partner
-- **Huawei** : Kickoff partner
-
 The full startup TSC roster is listed in [CONTRIBUTING.md](https://github.com/project-openan/.github/blob/main/CONTRIBUTING.md).
 
 ## Contributing
@@ -79,4 +74,4 @@ OpenAN is licensed under the [Apache License, Version 2.0](https://www.apache.or
 - [OpenAN Website](https://openan.dev)
 - [LF Networking](https://lfnetworking.org)
 - [LFN Charter](https://lfnetworking.org/wp-content/uploads/sites/7/2022/04/LF-Networking-Fund-Charter-updated-2020-04-29.pdf)
-- [Contact](mailto:info@lfnetworking.org)
+- [Contact](mailto:support@lfnetworking.org)
