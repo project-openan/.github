@@ -15,14 +15,32 @@ OpenAN is a candidate project under [LF Networking](https://lfnetworking.org), a
 
 OpenAN brings operators, vendors, and innovators of the telecom industry together around shared standards, shared skills, and a shared roadmap toward Autonomous Networks Level 5. The project provides open source implementations of the core components needed for telecom-grade multi-agent collaboration, grounded in industry standards including A2A-T, SPG, and intent APIs.
 
+## Get Started
+
+- Follow the Quick Start to deploy OpenAN ([English](https://github.com/project-openan/docs/blob/main/en/quick_start.md) · [中文](https://github.com/project-openan/docs/blob/main/zh/%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8.md)). The [openan-installation](https://github.com/project-openan/openan-installation) [v1.2.0 release](https://github.com/project-openan/openan-installation/releases/tag/v1.2.0) provides binary, Kubernetes, and offline Docker Compose installation tooling.
+- The latest OpenAN release is **2026 Winter**. See the release notes for component versions and downloads ([English](https://github.com/project-openan/docs/blob/main/en/release_notes.md) · [中文](https://github.com/project-openan/docs/blob/main/zh/%E5%8F%91%E8%A1%8C%E8%AF%B4%E6%98%8E.md)).
+- Read the [OpenAN Technical White Paper](https://openan.dev/news/2026-12-17-openan-technical-white-paper-2026.html) for the reference architecture and 2027 roadmap.
+
 ## Components
 
-| Component | Repositories | Description |
-|---|---|---|
-| **A2A-T SDK** | [`a2a-t-sdk-java`](https://github.com/project-openan/a2a-t-sdk-java), [`a2a-t-sdk-python`](https://github.com/project-openan/a2a-t-sdk-python) | A telecom-grade extension of the A2A protocol for deterministic, network-scenario-compliant cross-layer agent collaboration. Supports JSON-RPC and HTTP+REST. |
-| **Registry Center** | [`registry-center`](https://github.com/project-openan/registry-center) | An agent discovery service ("agent labor market") that manages agent addresses, registers skills, handles health management, and uses LLM-aided retrieval to map intents to the right agent. |
-| **Orchestration Center** | [`orchestration-center`](https://github.com/project-openan/orchestration-center) | A workflow orchestration hub featuring a workflow canvas, condition editor, property manager, and workflow market that bridges manual design and autonomous programming. |
-| **Documentation** | [`docs`](https://github.com/project-openan/docs) | Project documentation. |
+| Component | Repositories | Release | Description |
+|---|---|---|---|
+| **Registry Center** | [registry-center](https://github.com/project-openan/registry-center) | [v1.2.0](https://github.com/project-openan/registry-center/releases/tag/v1.2.0) | Registers and discovers AgentCards and manages approval, publishing, and agent health. |
+| **Orchestration Center** | [orchestration-center](https://github.com/project-openan/orchestration-center) | [v1.2.0](https://github.com/project-openan/orchestration-center/releases/tag/v1.2.0) | Designs, validates, and dispatches multi-agent workflows and records execution results. |
+| **Unified Portal** | [openan-portal](https://github.com/project-openan/openan-portal) | [v1.2.0](https://github.com/project-openan/openan-portal/releases/tag/v1.2.0) | Provides a shared web interface for agent management, workflow design, execution replay, and observability. |
+| **Knowledge Service** | [knowledge-service](https://github.com/project-openan/knowledge-service) | [v1.0.0](https://github.com/project-openan/knowledge-service/releases/tag/v1.0.0) | Provides document and graph knowledge bases, retrieval workflows, and question answering. |
+| **Observation Center** | [observability-center](https://github.com/project-openan/observability-center) | [v1.0.0](https://github.com/project-openan/observability-center/releases/tag/v1.0.0) | Provides a Portal plugin and query service for inspecting workflow runs, traces, metrics, and logs. |
+| **A2A-T SDK** | [Python](https://github.com/project-openan/a2a-t-sdk-python) · [Java](https://github.com/project-openan/a2a-t-sdk-java) | [Python v1.2.3](https://github.com/project-openan/a2a-t-sdk-python/releases/tag/v1.2.3) · [Java v1.2.3](https://github.com/project-openan/a2a-t-sdk-java/releases/tag/v1.2.3) | Implements the A2A-T protocol extensions for telecom agent collaboration. |
+| **Workflow Engine SDK** | [Python](https://github.com/project-openan/workflow-engine-sdk-python) · [Java](https://github.com/project-openan/workflow-engine-sdk-java) | [Python v1.0.0](https://github.com/project-openan/workflow-engine-sdk-python/releases/tag/v1.0.0) · [Java v1.0.0](https://github.com/project-openan/workflow-engine-sdk-java/releases/tag/v1.0.0) | Embeds workflow execution in applications, including parallel scheduling, A2A-T calls, and execution reporting. |
+| **Observability SDK (Java)** | [observability-sdk-java](https://github.com/project-openan/observability-sdk-java) | [v1.0.0](https://github.com/project-openan/observability-sdk-java/releases/tag/v1.0.0) | Instruments agents and workflows and exports traces, metrics, and logs through OpenTelemetry. |
+
+## Project Resources
+
+- [Documentation](https://github.com/project-openan/docs) includes the Quick Start, release notes, and links to component guides.
+- [A2A-T prompt templates](https://github.com/project-openan/a2a-t-prompt-templates-spec/tree/main/templates) provide structured prompt definitions for telecom scenarios.
+- [Demos](https://github.com/project-openan/openan-demo) provide telecom scenario examples and the OpenAN playground.
+- [Integration tests](https://github.com/project-openan/integration-test) provide test plans, test cases, and evaluation reports for end-to-end validation.
+- The [Python](https://github.com/project-openan/observability-sdk-python) and [TypeScript](https://github.com/project-openan/observability-sdk-ts) Observability SDK repositories provide additional language implementations.
 
 ## A2A-T Extensions
 
@@ -40,6 +58,7 @@ A2A-T extends the A2A protocol with four telecom-grade primitives:
 | Kickoff | March 2026 (MWC Barcelona) | China Mobile and Huawei announce OpenAN |
 | Seed Code and LFN Donation | June 2026 (DTW Copenhagen) | A2A-T SDK, Registry Center, and Orchestration Center are open sourced and donated to LF Networking |
 | Launch Innovations | December 2026 (TM Forum IHPP) | Scenario solution packages and additional contributors |
+| OpenAN 2026 Winter | December 2026 | Releases OpenAN 26 Winter with new components and features |
 | Commercial Verification | 2027 | Ongoing maintenance and commercial verification of OpenAN deployments |
 
 ## Community
